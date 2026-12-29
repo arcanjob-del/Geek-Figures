@@ -1,0 +1,11 @@
+[
+    {
+        "nome": "Goku Super Saiyajin",
+        "preco": 180.0,
+        "personagem": "Son Goku",
+        "franquia": "Dragon Ball",
+        "altura": 22,
+        "tipo": "Action Figure",
+        "id": 2
+    }
+]
